@@ -1,0 +1,14 @@
+.container {
+  margin-top: 50px;
+  text-align: center;
+}
+
+input {
+  padding: 8px;
+  width: 200px;
+}
+
+button {
+  padding: 8px 20px;
+  cursor: pointer;
+}
